@@ -4,7 +4,7 @@ BoardMeet is a `Node`-based web real-time communication application that provide
 
 Our platform also features an integrated in-call chat, enabling real-time messaging during video calls. Additionally, we offer a dynamic whiteboard feature to facilitate collaborative work. The interactive whiteboard serves as a virtual canvas where you can draw, write, and share media elements.
 
-Check out the deployed site at [https://boardmeet.onrender.com](https://boardmeet.onrender.com)
+Check out the deployed site at [https://board-meet-cg8x.onrender.com](https://board-meet-cg8x.onrender.com)
 
 
 ## About the Site
